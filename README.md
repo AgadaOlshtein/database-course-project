@@ -12,7 +12,7 @@ This project was completed as part of the **Database Management** course and inc
 - **Part C – SQL and BI Applications:**  
   Advanced SQL queries, business reports, and an interactive Power BI dashboard.
 
-## 🛠 Technologies
+## Technologies
 SQL Server, SQL, Power BI, ERD modeling, Excel
 
 ##  Deliverables
